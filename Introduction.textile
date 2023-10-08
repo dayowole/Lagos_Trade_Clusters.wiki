@@ -1,0 +1,8 @@
+Welcome to the Lagos_Trade_Clusters wiki!
+
+This project attempts to recent skills acquired to solve a real life issue.
+Samples of data from the recent enumeration of retail stores were obtained. In total, about 220,000 stores had been enumerated in the City. For context, Lagos is the commercial capital of Nigeria and the CPG industry has big weights like Coca Cola, Nestle, Pepsi, Unilever with commercial operations.
+
+It is somewhat daunting for the businesses to set up RTM structures to service those stores directly so ways to optimize the service are always sought. More often than not, the solution is within reach and that is what the team tried to get with the sample data.
+
+In the subsequent pages, we would provide the cleaned data (CSV), code (Jupyter Notebook), Tableau File (Data Visualization) and a summary of our initial findings in PPT.
