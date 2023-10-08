@@ -1,0 +1,3 @@
+[Lagos_TradeClusters.pdf](https://github.com/dayowole/Lagos_Trade_Clusters/files/12839810/Lagos_TradeClusters.pdf)
+
+A summary of our findings & thoughts are presented...
