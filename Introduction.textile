@@ -5,4 +5,6 @@ Samples of data from the recent enumeration of retail stores were obtained. In t
 
 It is somewhat daunting for the businesses to set up RTM structures to service those stores directly so ways to optimize the service are always sought. More often than not, the solution is within reach and that is what the team tried to get with the sample data.
 
+We discovered that the stores could clustered into 3/4 and approach to service can be developed for each cluster on the basis of their economic value i.e., leveraging the 80/20 principle in a way. The thoughts are detailed in a summary of our findings.
+
 In the subsequent pages, we would provide the cleaned data (CSV), code (Jupyter Notebook), Tableau File (Data Visualization) and a summary of our initial findings in PPT.
